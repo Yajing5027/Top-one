@@ -1,71 +1,69 @@
-# EduAI — Teacher-focused Toolkit
+# EduAI — AI-Powered Classroom Toolkit
 
-### 🏆 **Winner: 1st Place (Beginner Track) @ ColorStack x Google Developer Groups Hackathon 2026**
-> This project was developed during the **2026 ColorStack x Google Developer Groups Hackathon**, where it stood out among numerous entries to secure the top spot in the beginner category.
+**A collaborative hackathon project exploring how AI can support classroom feedback and assessment analysis.**
 
-Jump to: [Survey Flow](#survey-flow) · [Smart Curve Detailed Manual](#appendix-smart-curve-detailed-manual)
+🏆 **Winner — Beginner Track**  
+ColorStack × Google Developer Groups Hackathon 2026
 
----
+*Team Project · April 2026 · Built in under 24 hours*
 
-## Purpose
-EduAI helps teachers quickly gauge student understanding after a lecture by combining two complementary capabilities in one workflow: an in-class survey flow and a **Smart Curve** tool for fair score adjustments.
+## About the Project
 
-## Survey Flow
-This feature produces concise comprehension questions from slide text, lets teachers preview and publish a survey, and collects student confidence ratings. 
+EduAI was developed during the 2026 ColorStack × Google Developer Groups Hackathon.
 
-* **Highlights:** Preserves previewed questions on publish; Quick shareable student links; Aggregated AI summaries.
-* **Usage:** Paste slide text → Generate → Review & Publish → View Results.
+Our team explored how AI could help educators better understand student learning, identify knowledge gaps, and make more informed decisions about classroom assessments.
 
----
+Within a limited development window, we built two complementary prototypes focused on classroom surveys and grading analysis.
 
-## Why this matters
-- **Rapid Feedback:** Teachers can prioritize follow-up teaching immediately.
-- **Actionable Signals:** Per-topic scores and class averages guide remediation.
-- **Low-friction:** A streamlined workflow designed for real classroom environments.
+## What We Built
 
----
+### Classroom Survey
 
-## Implementation Notes
-- **Frontend:** Static single-page app under `frontend/` (core logic in `app.js`).
-- **Prototypes:** AI integration logic exists under `frontend/legacy/` and `Smart Curve/`.
+A teacher-focused interface designed to demonstrate a post-lecture feedback workflow.
 
----
+- Create and preview classroom surveys
+- Explore question generation from lesson content
+- Demonstrate student confidence ratings
+- Visualize sample classroom results and learning gaps
 
-## Appendix: Smart Curve Detailed Manual
-<a name="appendix-smart-curve-detailed-manual"></a>
+The frontend uses demonstration questions and sample data to illustrate the intended experience.
 
-### 📊 SMART CURVE | QUICK-ANALYSIS EDITION (MANUAL ENTRY)
+### Smart Curve
 
-**Description:**
-Smart Curve is a lightweight Flask application designed for educators to apply fair grading curves. This version uses manual data entry, making it extremely reliable for quick demonstrations and classroom use.
+An experimental grading-analysis prototype built with Python, Flask, and Google Gemini.
 
-#### 1. Prerequisites
-- Python 3.10 or higher.
-- Google Gemini API Key.
+- Analyze student assessment scores
+- Compare different grading curve methods
+- Explore question-level performance statistics
+- Generate AI-assisted assessment analysis
 
-#### 2. Installation
-```bash
-pip install flask requests python-dotenv
-```
+Smart Curve explores how AI might assist grading decisions. Its recommendations have not been validated as reliable measures of assessment fairness.
 
-#### 3. Setup
-1. Create a `.env` file in the same folder as `app.py`.
-2. Add your key: `GEMINI_API_KEY=your_actual_key_here`
-3. Ensure `index.html` is inside the `templates` folder.
+## Tech Stack
 
-#### 4. Running the App
-```bash
-python app.py
-```
-Access via: `http://127.0.0.1:5000`
+**Frontend:** HTML, CSS, JavaScript  
+**Backend:** Python, Flask  
+**AI Integration:** Google Gemini API
 
-#### 5. The Intelligence Curve (AI-Powered)
-The **Intelligence Curve** is our flagship feature that uses **Google Gemini** to analyze if a quiz was "unfair" due to poor wording or curriculum gaps.
-- **How it works:** If the AI detects a high failure rate on specific topics, it calculates a **"Voided Question Percentage"**, effectively removing "bad" questions without penalizing students.
+The repository contains the classroom survey interface and separate Smart Curve implementations developed during the hackathon.
 
-#### 6. Math Models
-- **Flat Curve:** Adds points based on the highest score.
-- **Root Curve:** Lifts lower scores more aggressively ($10 \times \sqrt{\text{score}}$).
+## Project Status
 
----
-*Developed for academic projects at MNSU, Mankato.*
+**Completed Hackathon Prototype**
+
+EduAI was developed as a proof of concept under a short hackathon deadline, not as a production-ready classroom platform.
+
+Some features rely on demonstration data, and the prototypes are not fully integrated into a deployed application.
+
+The repository preserves our team's work, ideas, and development experience.
+
+## Team
+
+Developed collaboratively by:
+
+- [@Mohakiybit](https://github.com/Mohakiybit)
+- [@Dagmawi20-tech](https://github.com/Dagmawi20-tech)
+- [@Ese-teni](https://github.com/Ese-teni)
+- [@Yajing5027](https://github.com/Yajing5027)
+
+*All four team members contributed to the project. Due to the hackathon's time constraints, some work was uploaded by other teammates, so GitHub's automated contributor statistics may not fully reflect individual participation.*
